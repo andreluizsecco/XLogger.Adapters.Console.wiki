@@ -98,3 +98,10 @@ namespace test
 }
 
 ```
+
+### Writing logs
+
+To view some ways to write logs in ASP.NET Core, check [here](https://github.com/andreluizsecco/XLogger.AspNetCore/wiki/get-started#writing-logs-with-loggerhub).
+
+### Output
+
