@@ -105,3 +105,4 @@ To view some ways to write logs in ASP.NET Core, check [here](https://github.com
 
 ### Output
 
+![image](https://user-images.githubusercontent.com/7199850/60136229-fe03a700-9779-11e9-80af-c25bc8ab6d27.png)
